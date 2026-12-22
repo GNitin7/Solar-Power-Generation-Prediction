@@ -84,16 +84,17 @@ Machine Learning Model Architecture
 
        Environmental Parameters
                   |
-        ---------------------
-        |        |          |
-   Temperature Humidity  Solar Irradiance
-        |        |          |
-        ---------------------
+       -------------------------
+       |           |           |
+  Temperature   Humidity   Solar Irradiance
+       |           |           |
+       -------------------------
                   |
-        Wind Speed & Cloud Cover
+          Wind Speed &
+           Cloud Cover
                   |
                   |
-          Input Dataset
+            Input Dataset
                   |
                   |
          Data Preprocessing
@@ -105,13 +106,13 @@ Machine Learning Model Architecture
        Random Forest Regressor
                   |
                   |
-         Model Training
+           Model Training
                   |
                   |
           Power Prediction
                   |
                   |
-       Model Performance Evaluation
+      Model Performance Evaluation
                   |
                   |
         Predicted Solar Power

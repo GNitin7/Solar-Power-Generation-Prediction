@@ -187,14 +187,12 @@ The model performance is evaluated using the following metrics:
 
 ---
 
----
-
 🚀 Build and Run
 
 Install Required Libraries
-
+```
 pip install pandas numpy matplotlib seaborn scikit-learn
-
+```
 Run the Project
 
 1. Open Kaggle Notebook or Jupyter Notebook.
@@ -208,7 +206,7 @@ Run the Project
 ---
 
 📂 Project Structure
-
+```
 Solar-Power-Generation-Prediction
 │
 ├── docs
@@ -217,7 +215,7 @@ Solar-Power-Generation-Prediction
 ├── Solar_Power_Generation_Prediction.ipynb
 │
 └── README.md
-
+```
 ---
 
 🏆 Features

@@ -170,11 +170,22 @@ A scatter plot compares the actual solar power values with the values predicted 
 
 The model performance is evaluated using the following metrics:
 
-Metric| Purpose
-R2 Score| Measures how well the model explains the variation in the target variable.
-Mean Absolute Error (MAE)| Measures the average absolute difference between actual and predicted values.
+<table>
+  <tr>
+    <th>Metric</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td>R2 Score</td>
+    <td>Measures how well the model explains the variation in the target variable.</td>
+  </tr>
+  <tr>
+    <td>Mean Absolute Error (MAE)</td>
+    <td>Measures the average absolute difference between actual and predicted values.</td>
+  </tr>
+</table>These metrics help evaluate the accuracy and performance of the prediction model.
 
-These metrics help evaluate the accuracy and performance of the prediction model.
+---
 
 ---
 

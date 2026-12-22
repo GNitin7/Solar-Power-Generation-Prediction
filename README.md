@@ -81,8 +81,8 @@ Solar Power Generation| Target value to be predicted
 🏗️ System Design
 
 Machine Learning Model Architecture
-
-       ```Environmental Parameters
+```text
+       Environmental Parameters
                   |
        -------------------------
        |           |           |
@@ -115,7 +115,8 @@ Machine Learning Model Architecture
       Model Performance Evaluation
                   |
                   |
-        Predicted Solar Power'''
+        Predicted Solar Power
+```
 ---
 
 🧠 Algorithm Used

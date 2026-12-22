@@ -4,16 +4,18 @@ A Machine Learning-based project that predicts solar power generation based on e
 
 ---
 
-📌 Project Information
+## 📌 Project Information
 
-Field| Detail
-Student Name| NITIN G
-Project Title| Solar Power Generation Prediction
-Domain| Machine Learning / Renewable Energy
-Language| Python
-Platform| Kaggle Notebook
-Algorithm| Random Forest Regressor
-Core Concepts| Data Analysis, Data Visualization, Regression, Machine Learning
+| Field | Detail |
+|---|---|
+| Register Number | 711524BEE034 |
+| Student Name | NITIN G |
+| Project Title | Solar Power Generation Prediction |
+| Domain | Machine Learning / Renewable Energy |
+| Language | Python |
+| Platform | Kaggle Notebook |
+| Algorithm | Random Forest Regressor |
+| Core Concepts | Data Analysis, Data Visualization, Regression, Machine Learning |
 
 ---
 

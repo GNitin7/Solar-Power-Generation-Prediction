@@ -266,12 +266,10 @@ Project: Solar Power Generation Prediction
 
 Domain: Machine Learning / Renewable Energy
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/GNitin7
 
 ---
 
 📄 License
 
 This project was developed for educational and learning purposes. It demonstrates the application of Machine Learning and Random Forest Regression for predicting solar power generation based on environmental parameters.
-
-Note: The project currently uses a synthetically generated dataset with 100 records. The results are for demonstration purposes and do not represent actual solar plant measurements.

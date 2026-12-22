@@ -1,4 +1,4 @@
-☀️ Solar Power Generation Prediction
+##☀️ Solar Power Generation Prediction
 
 A Machine Learning-based project that predicts solar power generation based on environmental conditions such as Temperature, Humidity, Solar Irradiance, Wind Speed, and Cloud Cover. The system uses the Random Forest Regression algorithm to analyze environmental parameters and estimate solar power generation.
 
@@ -19,7 +19,7 @@ A Machine Learning-based project that predicts solar power generation based on e
 
 ---
 
-📖 Overview
+##📖 Overview
 
 Solar energy is one of the most important renewable energy sources. Predicting solar power generation helps understand how environmental conditions affect electricity production.
 
@@ -38,7 +38,7 @@ This project includes:
 
 ---
 
-🎯 Objectives
+##🎯 Objectives
 
 - Predict solar power generation using machine learning.
 - Analyze the impact of environmental conditions on solar energy.
@@ -49,7 +49,7 @@ This project includes:
 
 ---
 
-📊 Dataset Description
+##📊 Dataset Description
 
 The project uses a synthetically generated dataset containing 100 records.
 
@@ -63,7 +63,7 @@ Solar Power Generation| Target value to be predicted
 
 ---
 
-⚙️ System Workflow
+##⚙️ System Workflow
 
 1. Import Required Libraries
 2. Generate Solar Power Dataset
@@ -78,7 +78,7 @@ Solar Power Generation| Target value to be predicted
 
 ---
 
-🏗️ System Design
+##🏗️ System Design
 
 Machine Learning Model Architecture
 ```text
@@ -119,7 +119,7 @@ Machine Learning Model Architecture
 ```
 ---
 
-🧠 Algorithm Used
+##🧠 Algorithm Used
 
 Random Forest Regression
 
@@ -138,7 +138,7 @@ Working Process
 
 ---
 
-📚 Technologies Used
+##📚 Technologies Used
 
 - Python
 - Pandas
@@ -152,7 +152,7 @@ Working Process
 
 ---
 
-📈 Data Visualization
+##📈 Data Visualization
 
 The project uses the following visualizations:
 
@@ -166,7 +166,7 @@ A scatter plot compares the actual solar power values with the values predicted 
 
 ---
 
-📊 Model Evaluation
+##📊 Model Evaluation
 
 The model performance is evaluated using the following metrics:
 
@@ -187,7 +187,7 @@ The model performance is evaluated using the following metrics:
 
 ---
 
-🚀 Build and Run
+##🚀 Build and Run
 
 Install Required Libraries
 ```
@@ -205,7 +205,7 @@ Run the Project
 
 ---
 
-📂 Project Structure
+##📂 Project Structure
 ```
 Solar-Power-Generation-Prediction
 │
@@ -218,7 +218,7 @@ Solar-Power-Generation-Prediction
 ```
 ---
 
-🏆 Features
+##🏆 Features
 
 - Solar Power Generation Prediction
 - Environmental Parameter Analysis
@@ -232,7 +232,7 @@ Solar-Power-Generation-Prediction
 
 ---
 
-📈 Future Enhancements
+##📈 Future Enhancements
 
 - Use real-time solar weather data.
 - Integrate IoT-based environmental sensors.
@@ -244,7 +244,7 @@ Solar-Power-Generation-Prediction
 
 ---
 
-🧠 Key Concepts Demonstrated
+##🧠 Key Concepts Demonstrated
 
 - Machine Learning
 - Supervised Learning
@@ -258,7 +258,7 @@ Solar-Power-Generation-Prediction
 
 ---
 
-🙋 Author
+##🙋 Author
 
 NITIN G
 
@@ -270,6 +270,6 @@ GitHub: https://github.com/GNitin7
 
 ---
 
-📄 License
+##📄 License
 
 This project was developed for educational and learning purposes. It demonstrates the application of Machine Learning and Random Forest Regression for predicting solar power generation based on environmental parameters.
